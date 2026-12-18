@@ -7,8 +7,6 @@
   <img src="assets/kepler-11.jpg" width="43%" alt="Planets crossing the face of the star Kepler-11">
 </p>
 
-*Artist's concepts of the [Kepler spacecraft](https://science.nasa.gov/resource/kepler-in-space-artist-concept/) and the [Kepler-11 planetary system](https://science.nasa.gov/photojournal/kepler-11-planetary-system-artist-concept/) by NASA/Ames/JPL-Caltech.*
-
 When a planet passes in front of its star, the star briefly appears dimmer. Kepler recorded these dips in brightness, but other events can produce similar signals. This project uses measurements from the Kepler catalog, such as transit depth, orbital period, and stellar radius, to distinguish the two classes.
 
 [Read the notebook](notebooks/final_notebook.ipynb) · [View the model card](docs/model_card.pdf) · [Explore the results](results/)
