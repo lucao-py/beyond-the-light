@@ -1,0 +1,13 @@
+Bom dia, Lucas!
+
+Estou realizando a avaliação dos projetos (entregas parciais) da disciplina IA004. A avaliação quantitativa será disponibilizada posteriormente, mas gostaria de antecipar algumas considerações para que você possa levá-las em conta na revisão do trabalho para a entrega final:
+
+Faltaram na discussão a conexão dos resultados com a EDA. Tinha sido solicitado também o plano para a entrega final (não é necessário revisar e reenviar).
+O código quase não tem comentários, e há células sem execução (incluindo o heatmap de correlação).
+As 24 colunas totalmente vazias passam pelo imputador e geram avisos; remova-as antes do Pipeline.
+Os 63 pares com Spearman ≥ 0,9 são um bom ponto de partida para a seleção de atributos; mantenha o agrupamento por estrela na validação.
+Também é importante atentar para os conteúdos vistos em aula depois desta entrega, como a otimização de hiperparâmetros feita da forma correta (busca com validação cruzada apenas no conjunto de treino) e o uso de Pipelines, que encapsulam pré-processamento e modelo e evitam vazamento de dados entre os folds. Aspectos como o tratamento do desbalanceamento de classes e a seleção de atributos (feature selection), que ainda serão estudados, também devem aparecer na entrega final, quando pertinentes.
+
+Esses ajustes ajudarão a tornar o trabalho mais claro, completo e consistente na entrega final.
+
+Att., Mariana
